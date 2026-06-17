@@ -1,0 +1,40 @@
+# HR Analytics Dashboard
+
+## Project Overview
+This Power BI dashboard provides insights into employee attrition, demographics, salary distribution, and workforce trends.
+
+## Objectives
+- Analyze employee attrition patterns
+- Identify high-risk departments and job roles
+- Understand salary and age distribution
+- Support HR decision-making
+
+## Tools Used
+- Power BI
+- DAX
+- Power Query
+- Excel/CSV
+
+## Key KPIs
+- Total Employees: 1470
+- Attrition Count: 237
+- Attrition Rate: 16.1%
+- Average Age: 37
+- Average Monthly Income: 6.5K
+
+## Dashboard Features
+- Department Filter
+- Attrition by Education
+- Attrition by Age Group
+- Attrition by Gender
+- Salary Slab Analysis
+- Years at Company Analysis
+- Attrition by Job Role
+
+
+
+## Dataset
+IBM HR Analytics Employee Attrition Dataset
+
+## Author
+Anshit Dwivedi
